@@ -19,6 +19,10 @@ All notable changes to this project are documented here. The format follows
   release of this repo; each release PR moves this image's label to the new
   version, so a release cut that way passes.
 
+### Fixed
+
+- `.sdlc/bin/sdlc` is sdlc's current bootstrap again: cosign comes from Red Hat's hardened image on registry.access.redhat.com, never ghcr.io (a2130).
+
 ## [0.3.2] - 2026-11-17
 
 ### Security
